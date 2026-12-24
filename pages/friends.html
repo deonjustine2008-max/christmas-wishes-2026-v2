@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Friends & Community | Christmas Wishes 2026</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:Arial,sans-serif;
+  color:#fff;
+  background:linear-gradient(145deg,#102b20,#071a15 65%,#32151a);
+}
+header{text-align:center;padding:42px 20px 25px}
+header a{color:#e9c979;text-decoration:none}
+header h1{font-family:Georgia,serif;font-size:clamp(32px,6vw,48px);margin:22px 0 10px}
+header p{color:#d8dfd8;line-height:1.6}
+main{max-width:900px;margin:auto;padding:15px 20px 60px}
+.card{
+  background:#ffffff0d;
+  border:1px solid #d8c17b55;
+  border-radius:18px;
+  padding:24px;
+  margin:20px 0;
+}
+h2{font-family:Georgia,serif;color:#f0d58c;margin-top:0}
+.description{color:#c8d3ca;line-height:1.6;font-size:14px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+button{
+  border:0;border-radius:9px;padding:12px 17px;
+  background:#d7b96c;color:#17251c;font-weight:bold;cursor:pointer;
+}
+button:hover{filter:brightness(1.08)}
+.tab{background:#ffffff18;color:#fff}
+.tab.active{background:#d7b96c;color:#17251c}
+input,textarea{
+  width:100%;padding:13px;margin:7px 0 12px;
+  border-radius:9px;border:1px solid #ffffff35;
+  background:#10251d;color:white;font:inherit;
+}
+input::placeholder,textarea::placeholder{color:#aab7ad}
+label{font-size:13px;color:#e1e8e1}
+.panel{display:none}
+.panel.active{display:block}
+.notice{
+  padding:14px;border-radius:10px;
+  background:#d7b96c15;border:1px solid #d7b96c55;
+  color:#e5d6a8;font-size:13px;line-height:1.6;
+}
+.chat-placeholder{
+  text-align:center;padding:30px 15px;
+  border:1px dashed #d7b96c66;border-radius:12px;
+  color:#c8d3ca;line-height:1.7;
+}
+footer{text-align:center;color:#aab7ad;padding:25px;font-size:13px}
+@media(max-width:520px){.card{padding:18px}}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="../index.html">← Back to Christmas Wishes</a>
+  <h1>Friends & Community</h1>
+  <p>Christmas feels even more special when shared with friends.</p>
+</header>
+
+<main>
+
+<section class="card">
+  <h2>Welcome to Our Community</h2>
+  <p class="description">
+    A place to connect with friends, share messages and create
+    wonderful Christmas memories.
+  </p>
+  <div class="notice">
+    Friend accounts and conversations will be protected by
+    individual accounts and backend permissions when Supabase
+    integration is completed.
+  </div>
+</section>
+
+<section class="card">
+  <div class="tabs">
+    <button class="tab active" data-panel="login">Login</button>
+    <button class="tab" data-panel="register">Register</button>
+    <button class="tab" data-panel="chat">Community</button>
+  </div>
+
+  <div class="panel active" id="login">
+    <h2>Welcome Back</h2>
+    <p class="description">Sign in to your friend account.</p>
+
+    <form id="loginForm">
+      <label for="loginEmail">Email or Username</label>
+      <input id="loginEmail" required placeholder="Enter your email or username">
+
+      <label for="loginPassword">Password</label>
+      <input id="loginPassword" type="password" required placeholder="Enter your password">
+
+      <button type="submit">Sign In</button>
+    </form>
+  </div>
+
+  <div class="panel" id="register">
+    <h2>Join the Community</h2>
+    <p class="description">
+      Registration will require a valid invitation code.
+    </p>
+
+    <form id="registerForm">
+      <label for="friendName">Your Name</label>
+      <input id="friendName" required placeholder="Enter your name">
+
+      <label for="friendUsername">Choose a Username</label>
+      <input id="friendUsername" required placeholder="Create a username">
+
+      <label for="friendEmail">Email Address</label>
+      <input id="friendEmail" type="email" required placeholder="Enter your email">
+
+      <label for="inviteCode">Invitation Code</label>
+      <input id="inviteCode" required placeholder="Enter your invitation code">
+
+      <label for="friendPassword">Create Password</label>
+      <input id="friendPassword" type="password" required minlength="8" placeholder="Create a password">
+
+      <button type="submit">Create Account</button>
+    </form>
+  </div>
+
+  <div class="panel" id="chat">
+    <h2>Community Chat</h2>
+    <p class="description">
+      Your conversations will appear here after secure account
+      access and messaging are implemented.
+    </p>
+
+    <div class="chat-placeholder">
+      <h3>💬 Your conversations await</h3>
+      <p>
+        One-to-one chats and group conversations will be
+        available here.
+      </p>
+      <p>Stay connected. Share the Christmas spirit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Community Guidelines</h2>
+  <p class="description">
+    • Respect everyone's privacy.<br>
+    • Be kind and respectful.<br>
+    • Never share another person's private information.<br>
+    • Keep conversations friendly and appropriate.
+  </p>
+  <div class="notice">
+    Important: Community conversations may be accessible to the
+    website owner/admin for moderation. They are not end-to-end encrypted.
+  </div>
+</section>
+
+</main>
+
+<footer>Christmas Wishes 2026 · Friends & Community</footer>
+
+<script>
+const tabs = document.querySelectorAll(".tab");
+const panels = document.querySelectorAll(".panel");
+
+tabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    tabs.forEach(item => item.classList.remove("active"));
+    panels.forEach(panel => panel.classList.remove("active"));
+
+    tab.classList.add("active");
+    document.getElementById(tab.dataset.panel).classList.add("active");
+  });
+});
+
+document.getElementById("loginForm").addEventListener("submit", event => {
+  event.preventDefault();
+  alert("Login is not connected yet. Supabase authentication will be added later.");
+});
+
+document.getElementById("registerForm").addEventListener("submit", event => {
+  event.preventDefault();
+  alert("Registration is not connected yet. Invitation-code verification and Supabase authentication will be added later.");
+});
+</script>
+
+</body>
+</html>
