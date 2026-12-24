@@ -50,18 +50,22 @@
       color: var(--gold);
       font-weight: bold;
       letter-spacing: 1px;
+      white-space: nowrap;
     }
 
     nav {
       display: flex;
-      gap: 22px;
+      gap: 18px;
       flex-wrap: wrap;
+      justify-content: center;
     }
 
     nav a {
       color: white;
       text-decoration: none;
       font-size: 14px;
+      white-space: nowrap;
+      transition: color .2s;
     }
 
     nav a:hover { color: var(--gold); }
@@ -307,7 +311,23 @@
 
     footer span { color: var(--gold); }
 
-    @media(max-width: 720px) {
+    .footer-nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px 22px;
+      margin: 15px 0;
+    }
+
+    .footer-nav a {
+      color: #d7d5c8;
+      text-decoration: none;
+      transition: color .2s;
+    }
+
+    .footer-nav a:hover { color: var(--gold); }
+
+    @media(max-width: 900px) {
       header {
         flex-direction: column;
         padding: 16px;
@@ -315,9 +335,11 @@
 
       nav {
         justify-content: center;
-        gap: 15px;
+        gap: 14px;
       }
+    }
 
+    @media(max-width: 720px) {
       .hero { min-height: 550px; }
 
       .generator-layout {
@@ -330,6 +352,7 @@
     @media(max-width: 380px) {
       nav { gap: 10px; }
       nav a { font-size: 12px; }
+      .logo { font-size: 18px; }
     }
   </style>
 </head>
@@ -338,10 +361,15 @@
 
 <header>
   <div class="logo">✦ CHRISTMAS 2026</div>
-  <nav>
-    <a href="#home">Home</a>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html">Home</a>
     <a href="#about">Explore</a>
     <a href="#generator">Create a Card</a>
+    <a href="pages/music.html">Music</a>
+    <a href="pages/friends.html">Friends</a>
+    <a href="pages/about.html">About</a>
+    <a href="pages/contact.html">Contact</a>
     <a href="#secret">A Little Secret</a>
   </nav>
 </header>
@@ -467,6 +495,15 @@
 
 <footer>
   <p>Made with <span>♥</span> and Christmas magic.</p>
+
+  <nav class="footer-nav" aria-label="Footer navigation">
+    <a href="index.html">Home</a>
+    <a href="pages/about.html">About</a>
+    <a href="pages/music.html">Music</a>
+    <a href="pages/friends.html">Friends</a>
+    <a href="pages/contact.html">Contact</a>
+  </nav>
+
   <p>Christmas Wishes 2026 · Version 2.0</p>
 </footer>
 
