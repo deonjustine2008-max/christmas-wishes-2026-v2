@@ -1,0 +1,529 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102c22">
+  <title>Christmas Wishes 2026</title>
+  <style>
+    :root {
+      --green: #102c22;
+      --green-light: #1b4936;
+      --red: #8e2028;
+      --gold: #d9b66f;
+      --cream: #fff8eb;
+      --white: #fff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--cream);
+      color: #20382c;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: rgba(16,44,34,.97);
+      color: white;
+      padding: 17px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid rgba(217,182,111,.4);
+    }
+
+    .logo {
+      font-size: 21px;
+      color: var(--gold);
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .hero {
+      min-height: 610px;
+      background:
+        linear-gradient(rgba(8,30,22,.79), rgba(8,30,22,.86)),
+        url("https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1800&q=85");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 90px 20px;
+      position: relative;
+    }
+
+    .hero-content { max-width: 760px; }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      font-size: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(43px, 8vw, 82px);
+      line-height: 1.08;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span { color: var(--gold); }
+
+    .hero p {
+      font-size: 19px;
+      line-height: 1.7;
+      color: #eee9dd;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      display: inline-block;
+      background: var(--gold);
+      color: #172b20;
+      padding: 14px 25px;
+      border: none;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+      background: #f0d49b;
+    }
+
+    .section {
+      padding: 85px 7%;
+      text-align: center;
+    }
+
+    .section-label {
+      color: var(--red);
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 12px;
+      margin-bottom: 15px;
+    }
+
+    .section h2 {
+      font-size: clamp(30px, 5vw, 43px);
+      color: var(--green);
+      margin-bottom: 17px;
+    }
+
+    .section-intro {
+      max-width: 620px;
+      margin: 0 auto 38px;
+      line-height: 1.7;
+      color: #68766c;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .feature {
+      background: white;
+      padding: 32px 22px;
+      border: 1px solid #e8dfcf;
+      border-radius: 8px;
+    }
+
+    .feature-icon {
+      font-size: 36px;
+      margin-bottom: 15px;
+    }
+
+    .feature h3 {
+      color: var(--green);
+      margin-bottom: 10px;
+      font-size: 21px;
+    }
+
+    .feature p {
+      color: #68766c;
+      line-height: 1.6;
+      font-size: 14px;
+    }
+
+    .generator {
+      background: #f0eadc;
+    }
+
+    .generator-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      max-width: 1050px;
+      margin: auto;
+      text-align: left;
+      align-items: start;
+    }
+
+    .form-panel, .preview-panel {
+      background: white;
+      border-radius: 9px;
+      padding: 28px;
+      border: 1px solid #e4dac8;
+    }
+
+    .form-panel h3, .preview-panel h3 {
+      color: var(--green);
+      margin-bottom: 22px;
+      font-size: 23px;
+    }
+
+    label {
+      display: block;
+      margin: 17px 0 8px;
+      font-weight: bold;
+      color: #405346;
+      font-size: 14px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #d7d4ca;
+      border-radius: 5px;
+      font: inherit;
+      background: #fffefa;
+      color: #20382c;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 90px;
+    }
+
+    .form-panel .button {
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .card-preview {
+      min-height: 340px;
+      background: linear-gradient(145deg, #123b2b, #0b2119);
+      border: 5px solid var(--gold);
+      outline: 1px solid #123b2b;
+      outline-offset: 5px;
+      color: white;
+      padding: 35px 22px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 17px;
+    }
+
+    .card-preview .star {
+      font-size: 32px;
+      color: var(--gold);
+    }
+
+    .card-preview h4 {
+      font-size: 29px;
+      color: var(--gold);
+      overflow-wrap: anywhere;
+    }
+
+    .card-preview p {
+      line-height: 1.7;
+      font-size: 16px;
+      overflow-wrap: anywhere;
+    }
+
+    .card-preview .from {
+      color: var(--gold);
+      font-size: 13px;
+    }
+
+    .download-button {
+      margin-top: 25px;
+      width: 100%;
+    }
+
+    .secret {
+      background: var(--green);
+      color: white;
+    }
+
+    .secret h2 { color: var(--gold); }
+
+    .secret p {
+      max-width: 600px;
+      margin: 0 auto 25px;
+      line-height: 1.8;
+      color: #e4e8e0;
+    }
+
+    footer {
+      background: #091c15;
+      color: #d7d5c8;
+      padding: 35px 7%;
+      text-align: center;
+      line-height: 2;
+      font-size: 13px;
+    }
+
+    footer span { color: var(--gold); }
+
+    @media(max-width: 720px) {
+      header {
+        flex-direction: column;
+        padding: 16px;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .hero { min-height: 550px; }
+
+      .generator-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .section { padding: 65px 6%; }
+    }
+
+    @media(max-width: 380px) {
+      nav { gap: 10px; }
+      nav a { font-size: 12px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✦ CHRISTMAS 2026</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">Explore</a>
+    <a href="#generator">Create a Card</a>
+    <a href="#secret">A Little Secret</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="eyebrow">A Season of Joy · 2026</div>
+      <h1>Christmas <span>Wishes</span></h1>
+      <p>A little magic, made for everyone.</p>
+      <a class="button" href="#generator">Create Your Christmas Card</a>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="section-label">Celebrate the Season</div>
+    <h2>More Than Just a Greeting</h2>
+    <p class="section-intro">
+      Christmas is about sharing happiness, creating memories
+      and making someone feel special. Let's make this season
+      a little more meaningful.
+    </p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">🎄</div>
+        <h3>Christmas Magic</h3>
+        <p>Enjoy the warmth and beauty of the festive season.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">💌</div>
+        <h3>Personal Greetings</h3>
+        <p>Create a Christmas message for someone special.</p>
+      </div>
+
+      <div class="feature">
+        <div class="feature-icon">⭐</div>
+        <h3>Beautiful Memories</h3>
+        <p>Celebrate the moments that make Christmas wonderful.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section generator" id="generator">
+    <div class="section-label">Made With Love</div>
+    <h2>Create Your Christmas Card</h2>
+    <p class="section-intro">
+      Add a name, choose a greeting and create a festive card.
+    </p>
+
+    <div class="generator-layout">
+      <div class="form-panel">
+        <h3>Personalize Your Card</h3>
+
+        <label for="recipient">Recipient's Name</label>
+        <input id="recipient" type="text"
+          placeholder="Enter a name" maxlength="35">
+
+        <label for="template">Choose a Greeting</label>
+        <select id="template">
+          <option value="May your Christmas be filled with happiness, laughter and beautiful memories!">
+            Christmas Joy
+          </option>
+          <option value="Wishing you peace, love and countless reasons to smile this Christmas!">
+            Peace & Love
+          </option>
+          <option value="May the magic of Christmas brighten your days and fill your year with happiness!">
+            Christmas Magic
+          </option>
+          <option value="Wishing you a wonderful Christmas and a fantastic year ahead!">
+            Season's Wishes
+          </option>
+        </select>
+
+        <label for="custom">Your Personal Message (Optional)</label>
+        <textarea id="custom"
+          placeholder="Write your own message..."></textarea>
+
+        <label for="sender">From</label>
+        <input id="sender" type="text"
+          placeholder="Your name" maxlength="35">
+
+        <button class="button" id="updateCard" type="button">
+          Update My Card
+        </button>
+      </div>
+
+      <div class="preview-panel">
+        <h3>Live Preview</h3>
+
+        <div class="card-preview" id="card">
+          <div class="star">✦ ✧ ✦</div>
+          <h4>Merry Christmas!</h4>
+          <p id="cardRecipient">To Someone Special</p>
+          <p id="cardMessage">
+            May your Christmas be filled with happiness,
+            laughter and beautiful memories!
+          </p>
+          <div class="star">🎄</div>
+          <p class="from" id="cardSender">With warm wishes</p>
+        </div>
+
+        <button class="button download-button"
+          id="downloadCard" type="button">
+          Download Card as PNG
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section secret" id="secret">
+    <div class="section-label">Something Special</div>
+    <h2>A Little Christmas Secret</h2>
+    <p>
+      Some Christmas surprises are meant to be discovered.
+      A special little corner is being prepared.
+      Stay tuned for something wonderful.
+    </p>
+    <a class="button" href="#home">Back to Christmas</a>
+  </section>
+</main>
+
+<footer>
+  <p>Made with <span>♥</span> and Christmas magic.</p>
+  <p>Christmas Wishes 2026 · Version 2.0</p>
+</footer>
+
+<script>
+  const recipient = document.getElementById("recipient");
+  const template = document.getElementById("template");
+  const custom = document.getElementById("custom");
+  const sender = document.getElementById("sender");
+
+  function updateCard() {
+    const name = recipient.value.trim();
+    const message = custom.value.trim() || template.value;
+    const from = sender.value.trim();
+
+    document.getElementById("cardRecipient").textContent =
+      name ? "To " + name : "To Someone Special";
+
+    document.getElementById("cardMessage").textContent = message;
+
+    document.getElementById("cardSender").textContent =
+      from ? "With warm wishes, " + from : "With warm wishes";
+  }
+
+  document.getElementById("updateCard")
+    .addEventListener("click", updateCard);
+
+  [recipient, template, custom, sender].forEach(element => {
+    element.addEventListener("input", updateCard);
+    element.addEventListener("change", updateCard);
+  });
+
+  document.getElementById("downloadCard")
+    .addEventListener("click", async () => {
+      const card = document.getElementById("card");
+
+      if (typeof html2canvas === "undefined") {
+        alert("The card download library could not load. Please check your internet connection and try again.");
+        return;
+      }
+
+      try {
+        const canvas = await html2canvas(card, {
+          scale: 2,
+          backgroundColor: null
+        });
+
+        const link = document.createElement("a");
+        link.download = "Christmas-Wishes-2026.png";
+        link.href = canvas.toDataURL("image/png");
+        link.click();
+      } catch (error) {
+        alert("Unable to download the card. Please try again.");
+      }
+    });
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+</body>
+</html>
