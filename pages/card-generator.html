@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102c22">
+  <title>Christmas Card Studio | Christmas Wishes 2026</title>
+
+  <style>
+    :root {
+      --green: #102c22;
+      --green2: #1b4936;
+      --red: #8e2028;
+      --gold: #d9b66f;
+      --cream: #fff8eb;
+      --white: #fff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: var(--cream);
+      color: var(--green);
+      min-height: 100vh;
+    }
+
+    header {
+      background: var(--green);
+      padding: 20px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    .logo {
+      color: var(--gold);
+      font-size: 21px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    header a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #102c22, #1b4936);
+      text-align: center;
+      padding: 65px 20px;
+      color: white;
+    }
+
+    .hero small {
+      color: var(--gold);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 55px);
+      margin: 20px 0 15px;
+    }
+
+    .hero p {
+      color: #e2e9df;
+      line-height: 1.7;
+    }
+
+    .studio {
+      max-width: 1150px;
+      margin: 55px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .panel {
+      background: white;
+      border: 1px solid #e8dfcf;
+      border-radius: 10px;
+      padding: 28px;
+      box-shadow: 0 8px 25px rgba(16,44,34,.05);
+    }
+
+    .panel h2 {
+      margin-bottom: 22px;
+      font-size: 24px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      font-size: 14px;
+      margin: 18px 0 8px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #d9d7cf;
+      border-radius: 5px;
+      font-family: inherit;
+      font-size: 15px;
+      background: #fffefa;
+      color: var(--green);
+    }
+
+    textarea {
+      min-height: 105px;
+      resize: vertical;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: 2px solid var(--gold);
+    }
+
+    .button {
+      width: 100%;
+      padding: 14px;
+      margin-top: 20px;
+      border: none;
+      border-radius: 5px;
+      background: var(--green);
+      color: white;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .button:hover {
+      background: var(--red);
+      transform: translateY(-2px);
+    }
+
+    .preview-heading {
+      margin-bottom: 22px;
+    }
+
+    .card {
+      min-height: 420px;
+      padding: 30px 20px;
+      border: 7px solid var(--gold);
+      outline: 1px solid var(--green);
+      outline-offset: 4px;
+      background: linear-gradient(145deg, #123b2b, #071c14);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 20px;
+      overflow-wrap: anywhere;
+      transition: .3s;
+    }
+
+    .card .decoration {
+      color: var(--gold);
+      font-size: 35px;
+    }
+
+    .card h2 {
+      color: var(--gold);
+      font-size: 34px;
+      line-height: 1.2;
+    }
+
+    .card .recipient {
+      font-size: 20px;
+    }
+
+    .card .message {
+      font-size: 17px;
+      line-height: 1.8;
+      max-width: 390px;
+      white-space: pre-wrap;
+    }
+
+    .card .sender {
+      color: var(--gold);
+      font-size: 14px;
+    }
+
+    .download {
+      background: var(--gold);
+      color: var(--green);
+    }
+
+    .download:hover {
+      background: #ebcd8e;
+      color: var(--green);
+    }
+
+    .note {
+      color: #758078;
+      font-size: 12px;
+      line-height: 1.6;
+      margin-top: 15px;
+    }
+
+    footer {
+      background: #091c15;
+      color: white;
+      text-align: center;
+      padding: 28px 15px;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+    footer span {
+      color: var(--gold);
+    }
+
+    @media(max-width: 800px) {
+      .studio {
+        grid-template-columns: 1fr;
+        margin: 35px auto;
+      }
+    }
+
+    @media(max-width: 420px) {
+      .panel {
+        padding: 19px;
+      }
+
+      .card {
+        min-height: 370px;
+      }
+
+      .card h2 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">✦ CHRISTMAS 2026</div>
+  <a href="../index.html">← Back to Homepage</a>
+</header>
+
+<section class="hero">
+  <small>Christmas Wishes 2026</small>
+  <h1>Christmas Card Studio</h1>
+  <p>Create something beautiful for someone special.</p>
+</section>
+
+<main class="studio">
+
+  <section class="panel">
+    <h2>✉ Design Your Card</h2>
+
+    <label for="recipient">Recipient's Name</label>
+    <input id="recipient" type="text"
+      maxlength="35" placeholder="Enter recipient's name">
+
+    <label for="template">Choose a Card Greeting</label>
+    <select id="template">
+      <option value="May your Christmas be filled with happiness, laughter and beautiful memories!">
+        Christmas Joy
+      </option>
+      <option value="Wishing you peace, love and countless reasons to smile this Christmas!">
+        Peace and Love
+      </option>
+      <option value="May the magic of Christmas brighten your days and your coming year!">
+        Christmas Magic
+      </option>
+      <option value="Wishing you a wonderful Christmas and a fantastic New Year!">
+        Season's Wishes
+      </option>
+      <option value="May your home be filled with warmth, joy and the spirit of Christmas!">
+        Warm Christmas
+      </option>
+    </select>
+
+    <label for="message">Personal Message</label>
+    <textarea id="message"
+      maxlength="400"
+      placeholder="Write your own message..."></textarea>
+
+    <label for="sender">Your Name</label>
+    <input id="sender" type="text"
+      maxlength="35" placeholder="Enter your name">
+
+    <label for="theme">Card Theme</label>
+    <select id="theme">
+      <option value="green">Forest Green & Gold</option>
+      <option value="red">Christmas Red & Gold</option>
+      <option value="cream">Elegant Cream & Gold</option>
+    </select>
+
+    <button class="button" id="reset">Reset Card</button>
+  </section>
+
+  <section class="panel">
+    <h2 class="preview-heading">✦ Your Card Preview</h2>
+
+    <div class="card" id="card">
+      <div class="decoration">✦ ✧ ✦</div>
+      <h2>Merry Christmas!</h2>
+      <p class="recipient" id="cardRecipient">
+        To Someone Special
+      </p>
+      <p class="message" id="cardMessage">
+        May your Christmas be filled with happiness,
+        laughter and beautiful memories!
+      </p>
+      <div class="decoration">🎄</div>
+      <p class="sender" id="cardSender">
+        With warm wishes
+      </p>
+    </div>
+
+    <button class="button download" id="download">
+      ↓ Download Christmas Card (PNG)
+    </button>
+
+    <p class="note">
+      Your card is generated in your browser.
+      No account is required.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Made with <span>♥</span> and Christmas magic.</p>
+  <p>Christmas Wishes 2026 · Card Studio</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<script>
+  const recipient = document.getElementById("recipient");
+  const template = document.getElementById("template");
+  const message = document.getElementById("message");
+  const sender = document.getElementById("sender");
+  const theme = document.getElementById("theme");
+  const card = document.getElementById("card");
+
+  function updatePreview() {
+    document.getElementById("cardRecipient").textContent =
+      recipient.value.trim()
+        ? "To " + recipient.value.trim()
+        : "To Someone Special";
+
+    document.getElementById("cardMessage").textContent =
+      message.value.trim() || template.value;
+
+    document.getElementById("cardSender").textContent =
+      sender.value.trim()
+        ? "With warm wishes, " + sender.value.trim()
+        : "With warm wishes";
+
+    const themes = {
+      green: "linear-gradient(145deg, #123b2b, #071c14)",
+      red: "linear-gradient(145deg, #9b252e, #421018)",
+      cream: "linear-gradient(145deg, #f8edcf, #dfc58d)"
+    };
+
+    card.style.background = themes[theme.value];
+
+    const cream = theme.value === "cream";
+    card.style.color = cream ? "#20382c" : "#ffffff";
+    card.querySelector("h2").style.color =
+      cream ? "#8e2028" : "#d9b66f";
+
+    card.querySelectorAll(".decoration").forEach(item => {
+      item.style.color = cream ? "#8e2028" : "#d9b66f";
+    });
+
+    document.getElementById("cardSender").style.color =
+      cream ? "#8e2028" : "#d9b66f";
+  }
+
+  [recipient, template, message, sender, theme].forEach(element => {
+    element.addEventListener("input", updatePreview);
+    element.addEventListener("change", updatePreview);
+  });
+
+  document.getElementById("reset").addEventListener("click", () => {
+    recipient.value = "";
+    message.value = "";
+    sender.value = "";
+    template.selectedIndex = 0;
+    theme.value = "green";
+    updatePreview();
+  });
+
+  document.getElementById("download").addEventListener("click", async () => {
+    if (typeof html2canvas === "undefined") {
+      alert("Download library unavailable. Check your internet connection.");
+      return;
+    }
+
+    const button = document.getElementById("download");
+
+    try {
+      button.disabled = true;
+      button.textContent = "Preparing your card...";
+
+      const canvas = await html2canvas(card, {
+        scale: 2,
+        backgroundColor: null
+      });
+
+      const link = document.createElement("a");
+      link.download = "Christmas-Wishes-2026.png";
+      link.href = canvas.toDataURL("image/png");
+      link.click();
+
+    } catch (error) {
+      console.error(error);
+      alert("Unable to download your card. Please try again.");
+
+    } finally {
+      button.disabled = false;
+      button.textContent = "↓ Download Christmas Card (PNG)";
+    }
+  });
+
+  updatePreview();
+</script>
+
+</body>
+</html>
