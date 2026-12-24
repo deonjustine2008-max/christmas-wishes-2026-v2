@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Christmas Wishes 2026</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;min-height:100vh;
+  font-family:Arial,sans-serif;color:#fff;
+  background:linear-gradient(145deg,#102b20,#071a15 65%,#32151a);
+}
+header{text-align:center;padding:42px 20px 25px}
+header a{color:#e9c979;text-decoration:none}
+header h1{font-family:Georgia,serif;font-size:clamp(34px,6vw,48px);margin:22px 0 10px}
+header p{color:#d8dfd8;line-height:1.6}
+main{max-width:760px;margin:auto;padding:15px 20px 60px}
+.card{
+  background:#ffffff0d;border:1px solid #d8c17b55;
+  border-radius:18px;padding:25px;margin:20px 0;
+}
+h2{font-family:Georgia,serif;color:#f0d58c}
+p{color:#c8d3ca;line-height:1.7;font-size:14px}
+label{display:block;color:#e1e8e1;font-size:13px;margin-top:15px}
+input,textarea{
+  width:100%;padding:13px;margin-top:7px;
+  border-radius:9px;border:1px solid #ffffff35;
+  background:#10251d;color:white;font:inherit;
+}
+input::placeholder,textarea::placeholder{color:#aab7ad}
+textarea{min-height:140px;resize:vertical}
+button{
+  border:0;border-radius:9px;padding:13px 19px;
+  background:#d7b96c;color:#17251c;
+  font-weight:bold;cursor:pointer;margin-top:18px;
+}
+button:hover{filter:brightness(1.08)}
+.notice{
+  background:#d7b96c15;border:1px solid #d7b96c55;
+  color:#e5d6a8;padding:14px;border-radius:10px;
+  font-size:13px;line-height:1.7;
+}
+footer{text-align:center;color:#aab7ad;padding:25px;font-size:13px}
+@media(max-width:520px){.card{padding:19px}}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="../index.html">← Back to Homepage</a>
+  <h1>Get in Touch</h1>
+  <p>Have a question or feedback? We'd love to hear from you.</p>
+</header>
+
+<main>
+
+<section class="card">
+  <h2>Contact Christmas Wishes 2026</h2>
+  <p>
+    Thank you for visiting our website. Your feedback and
+    suggestions help us improve the Christmas experience.
+  </p>
+
+  <div class="notice">
+    The contact form is currently a frontend prototype.
+    Message delivery will be enabled after a secure backend
+    or approved email service is connected.
+  </div>
+</section>
+
+<section class="card">
+  <h2>Send a Message</h2>
+
+  <form id="contactForm">
+    <label for="name">Your Name</label>
+    <input id="name" name="name" required maxlength="80"
+      placeholder="Enter your name">
+
+    <label for="email">Your Email</label>
+    <input id="email" name="email" type="email" required
+      maxlength="254" placeholder="Enter your email address">
+
+    <label for="subject">Subject</label>
+    <input id="subject" name="subject" required maxlength="120"
+      placeholder="What is your message about?">
+
+    <label for="message">Your Message</label>
+    <textarea id="message" name="message" required maxlength="2000"
+      placeholder="Write your message here..."></textarea>
+
+    <button type="submit">Submit Message</button>
+  </form>
+</section>
+
+<section class="card">
+  <h2>Privacy Notice</h2>
+  <p>
+    Please do not include passwords, invitation codes,
+    private photographs or other sensitive information
+    in contact messages.
+  </p>
+  <p>
+    Your information should only be collected and processed
+    after an appropriate secure message-handling system
+    has been configured.
+  </p>
+</section>
+
+</main>
+
+<footer>Christmas Wishes 2026 · Thank you for reaching out.</footer>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit",event=>{
+  event.preventDefault();
+  alert("Thank you! The contact form is not connected yet, so your message has not been sent.");
+});
+</script>
+
+</body>
+</html>
