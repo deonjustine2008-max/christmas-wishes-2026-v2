@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#102c22">
   <title>Christmas Wishes 2026</title>
+
   <style>
     :root {
       --green: #102c22;
@@ -286,6 +287,39 @@
       width: 100%;
     }
 
+    /* Advanced Card Studio promotion */
+
+    .studio-promo {
+      max-width: 760px;
+      margin: 38px auto 0;
+      padding: 28px 24px;
+      text-align: center;
+      background: #fffaf0;
+      border: 1px solid #d9c69f;
+      border-radius: 9px;
+    }
+
+    .studio-promo h3 {
+      color: var(--green);
+      font-size: 23px;
+      margin-bottom: 10px;
+    }
+
+    .studio-promo p {
+      color: #68766c;
+      line-height: 1.7;
+      margin-bottom: 19px;
+    }
+
+    .studio-promo .button {
+      background: var(--green-light);
+      color: white;
+    }
+
+    .studio-promo .button:hover {
+      background: var(--green);
+    }
+
     .secret {
       background: var(--green);
       color: white;
@@ -375,6 +409,7 @@
 </header>
 
 <main>
+
   <section class="hero" id="home">
     <div class="hero-content">
       <div class="eyebrow">A Season of Joy · 2026</div>
@@ -394,6 +429,7 @@
     </p>
 
     <div class="features">
+
       <div class="feature">
         <div class="feature-icon">🎄</div>
         <h3>Christmas Magic</h3>
@@ -411,6 +447,7 @@
         <h3>Beautiful Memories</h3>
         <p>Celebrate the moments that make Christmas wonderful.</p>
       </div>
+
     </div>
   </section>
 
@@ -422,6 +459,7 @@
     </p>
 
     <div class="generator-layout">
+
       <div class="form-panel">
         <h3>Personalize Your Card</h3>
 
@@ -478,7 +516,22 @@
           Download Card as PNG
         </button>
       </div>
+
     </div>
+
+    <!-- Separate Advanced Card Studio option -->
+
+    <div class="studio-promo">
+      <h3>Want More Creative Options?</h3>
+      <p>
+        Explore our Card Studio for more designs, fonts, colours,
+        photo uploads and creative ways to personalise your Christmas card.
+      </p>
+      <a class="button" href="pages/card-generator.html">
+        Try Our Card Studio →
+      </a>
+    </div>
+
   </section>
 
   <section class="section secret" id="secret">
@@ -491,6 +544,7 @@
     </p>
     <a class="button" href="#home">Back to Christmas</a>
   </section>
+
 </main>
 
 <footer>
@@ -506,9 +560,10 @@
 
   <p>Christmas Wishes 2026 · Version 2.0</p>
 </footer>
-  
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="supabase-config.js"></script>
+
 <script>
   const recipient = document.getElementById("recipient");
   const template = document.getElementById("template");
