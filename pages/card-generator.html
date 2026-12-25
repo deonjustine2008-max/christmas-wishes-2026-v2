@@ -7,372 +7,352 @@
 <meta name="theme-color" content="#102c22">
 <title>Christmas Card Studio | Christmas Wishes 2026</title>
 <style>
-:root {
-  --green:#102c22;
-  --gold:#d9b66f;
-  --cream:#fff8eb;
-}
-* { margin:0; padding:0; box-sizing:border-box; }
-body {
-  font-family:Georgia,serif;
-  background:var(--cream);
-  color:var(--green);
-  min-height:100vh;
-}
-header {
-  background:var(--green);
-  padding:20px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-  flex-wrap:wrap;
-  border-bottom:2px solid var(--gold);
-}
-.logo { color:var(--gold); font-size:21px; font-weight:bold; }
-header a { color:white; text-decoration:none; font-size:14px; }
-header a:hover { color:var(--gold); }
-.hero {
-  background:linear-gradient(135deg,#102c22,#1b4936);
-  text-align:center;
-  padding:65px 20px;
-  color:white;
-}
-.hero small {
-  color:var(--gold);
-  letter-spacing:4px;
-  text-transform:uppercase;
-}
-.hero h1 { font-size:clamp(34px,6vw,55px); margin:20px 0 15px; }
-.hero p { color:#e2e9df; line-height:1.7; }
-.studio {
-  max-width:1150px;
-  margin:55px auto;
-  padding:0 20px;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:30px;
-  align-items:start;
-}
-.panel {
-  background:white;
-  border:1px solid #e8dfcf;
-  border-radius:10px;
-  padding:28px;
-  box-shadow:0 8px 25px rgba(16,44,34,.05);
-}
-.panel h2 { margin-bottom:22px; font-size:24px; }
-label {
-  display:block;
-  font-weight:bold;
-  font-size:14px;
-  margin:18px 0 8px;
-}
-input,textarea,select {
-  width:100%;
-  padding:13px;
-  border:1px solid #d9d7cf;
-  border-radius:5px;
-  font-family:inherit;
-  font-size:15px;
-  background:#fffefa;
-  color:var(--green);
-}
-textarea { min-height:105px; resize:vertical; }
-input:focus,textarea:focus,select:focus {
-  outline:2px solid var(--gold);
-}
-.button {
-  width:100%;
-  padding:14px;
-  margin-top:20px;
-  border:none;
-  border-radius:5px;
-  background:var(--green);
-  color:white;
-  font-size:15px;
-  font-weight:bold;
-  cursor:pointer;
-  transition:.2s;
-}
-.button:hover { background:#8e2028; transform:translateY(-2px); }
-.button:disabled { opacity:.6; cursor:wait; }
-.preview-heading { margin-bottom:22px; }
-.card {
-  min-height:440px;
-  padding:30px 20px;
-  border:8px double var(--gold);
-  outline:1px solid var(--green);
-  outline-offset:4px;
-  background:linear-gradient(145deg,#5b101c,#21070d);
-  color:white;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  gap:19px;
-  overflow-wrap:anywhere;
-  transition:.3s;
-}
-.card .decoration {
-  color:var(--gold);
-  font-size:35px;
-  letter-spacing:5px;
-}
-.card h2 {
-  color:var(--gold);
-  font-size:34px;
-  line-height:1.2;
-}
-.card .recipient { font-size:20px; }
-.card .subtitle {
-  color:var(--gold);
-  font-size:14px;
-  letter-spacing:1px;
-  text-transform:uppercase;
-}
-.card .message {
-  font-size:17px;
-  line-height:1.8;
-  max-width:390px;
-  white-space:pre-wrap;
-}
-.card .sender { color:var(--gold); font-size:14px; }
-.card[data-design="royal"] { border:12px double var(--gold); }
-.card[data-design="winter"] { border-radius:28px; border-style:ridge; }
-.card[data-design="starlight"] { border:3px solid var(--gold); outline:5px double var(--gold); }
-.card[data-design="gilded"] { border-width:14px 5px; border-style:groove; }
-.card[data-design="evergreen"] { border-radius:0 35px 0 35px; }
-.card[data-design="snow"] { border-style:dotted; border-width:9px; }
-.card[data-design="glow"] { border-radius:22px; box-shadow:inset 0 0 35px rgba(255,255,255,.16); }
-.card[data-design="candlelight"] { border-width:3px; outline:8px solid rgba(217,182,111,.35); }
-.card[data-design="holly"] { border-radius:45px 8px; border-style:double; }
-.card[data-design="midnight"] { border-width:4px; outline:7px dotted var(--gold); }
-.card[data-design="ribbon"] { border-width:12px 5px; border-style:double; border-radius:8px; }
-.download { background:var(--gold); color:var(--green); }
-.download:hover { background:#ebcd8e; color:var(--green); }
-.note { color:#758078; font-size:12px; line-height:1.6; margin-top:15px; }
-footer {
-  background:#091c15;
-  color:white;
-  text-align:center;
-  padding:28px 15px;
-  font-size:13px;
-  line-height:2;
-}
-footer span { color:var(--gold); }
-@media(max-width:800px) {
-  .studio { grid-template-columns:1fr; margin:35px auto; }
-}
-@media(max-width:420px) {
-  .panel { padding:19px; }
-  .card { min-height:370px; }
-  .card h2 { font-size:27px; }
-}
+:root{--green:#102c22;--gold:#d9b66f;--cream:#fff8eb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,serif;background:var(--cream);color:var(--green);min-height:100vh}
+header{background:var(--green);padding:20px 7%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;border-bottom:2px solid var(--gold)}
+.logo{color:var(--gold);font-size:21px;font-weight:bold}
+header a{color:white;text-decoration:none}
+.hero{background:linear-gradient(135deg,#102c22,#1b4936);text-align:center;padding:55px 20px;color:white}
+.hero small{color:var(--gold);letter-spacing:4px;text-transform:uppercase}
+.hero h1{font-size:clamp(34px,6vw,55px);margin:18px 0}
+.hero p{line-height:1.7;color:#e2e9df}
+.studio{max-width:1200px;margin:45px auto;padding:0 18px;display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:start}
+.panel{background:white;border:1px solid #e8dfcf;border-radius:10px;padding:25px;box-shadow:0 8px 25px #102c2210}
+.panel h2{margin-bottom:18px}
+label{display:block;font-weight:bold;font-size:14px;margin:17px 0 7px}
+input,textarea,select{width:100%;padding:12px;border:1px solid #d9d7cf;border-radius:5px;font-family:inherit;font-size:15px;background:#fffefa;color:var(--green)}
+input[type=color]{height:48px;padding:5px;cursor:pointer}
+input[type=file]{font-size:13px}
+textarea{min-height:100px;resize:vertical}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--gold)}
+.button{width:100%;padding:14px;margin-top:17px;border:0;border-radius:5px;background:var(--green);color:white;font-weight:bold;font-size:15px;cursor:pointer}
+.button:hover{background:#8e2028}
+.button:disabled{opacity:.6;cursor:wait}
+.card{min-height:460px;padding:30px 22px;border:8px double var(--gold);outline:1px solid var(--green);outline-offset:4px;background:linear-gradient(145deg,#5b101c,#21070d);color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:19px;overflow-wrap:anywhere}
+.card .decoration{color:var(--gold);font-size:34px;letter-spacing:5px}
+.card h2{color:var(--gold);font-size:34px;line-height:1.2;margin:0}
+.card .recipient{font-size:20px}
+.card .subtitle{color:var(--gold);font-size:14px;letter-spacing:1px;text-transform:uppercase}
+.card .message{font-size:17px;line-height:1.8;max-width:390px;white-space:pre-wrap}
+.card .sender{color:var(--gold);font-size:14px}
+.card[data-design=royal]{border:12px double var(--gold)}
+.card[data-design=winter]{border-radius:28px;border-style:ridge}
+.card[data-design=starlight]{border:3px solid var(--gold);outline:5px double var(--gold)}
+.card[data-design=gilded]{border-width:14px 5px;border-style:groove}
+.card[data-design=evergreen]{border-radius:0 35px}
+.card[data-design=snow]{border-style:dotted;border-width:9px}
+.card[data-design=glow]{border-radius:22px;box-shadow:inset 0 0 35px #ffffff29}
+.card[data-design=candlelight]{border-width:3px;outline:8px solid #d9b66f55}
+.card[data-design=holly]{border-radius:45px 8px;border-style:double}
+.card[data-design=midnight]{border-width:4px;outline:7px dotted var(--gold)}
+.card[data-design=ribbon]{border-width:12px 5px;border-style:double;border-radius:8px}
+#cardPhoto{display:none;max-width:80%;max-height:150px;object-fit:cover;border:3px solid var(--gold);border-radius:8px}
+.download{background:var(--gold);color:var(--green)}
+.download:hover{background:#ebcd8e;color:var(--green)}
+.note{color:#758078;font-size:12px;line-height:1.6;margin-top:10px}
+footer{background:#091c15;color:white;text-align:center;padding:28px 15px;font-size:13px;line-height:2}
+footer span{color:var(--gold)}
+@media(max-width:800px){.studio{grid-template-columns:1fr;margin:30px auto}}
+@media(max-width:420px){.panel{padding:18px}.card{min-height:380px}.card h2{font-size:27px}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">✦ CHRISTMAS 2026</div>
-  <a href="../index.html">← Back to Homepage</a>
+<div class="logo">✦ CHRISTMAS 2026</div>
+<a href="../index.html">← Back to Homepage</a>
 </header>
 
 <section class="hero">
-  <small>Christmas Wishes 2026</small>
-  <h1>Christmas Card Studio</h1>
-  <p>Create something beautiful for someone special.</p>
+<small>Christmas Wishes 2026</small>
+<h1>Christmas Card Studio</h1>
+<p>Create something beautiful for someone special.</p>
 </section>
 
 <main class="studio">
 <section class="panel">
-  <h2>✉ Design Your Card</h2>
+<h2>✉ Design Your Card</h2>
 
-  <label for="recipient">Recipient's Name</label>
-  <input id="recipient" type="text" maxlength="35" placeholder="Enter recipient's name">
+<label for="recipient">Recipient's Name</label>
+<input id="recipient" maxlength="35" placeholder="Enter recipient's name">
 
-  <label for="template">Choose a Card Greeting</label>
-  <select id="template">
-    <option value="May your Christmas be filled with happiness, laughter and beautiful memories!">Christmas Joy</option>
-    <option value="Wishing you peace, love and countless reasons to smile this Christmas!">Peace and Love</option>
-    <option value="May the magic of Christmas brighten your days and your coming year!">Christmas Magic</option>
-    <option value="Wishing you a wonderful Christmas and a fantastic New Year!">Season's Wishes</option>
-    <option value="May your home be filled with warmth, joy and the spirit of Christmas!">Warm Christmas</option>
-  </select>
+<label for="template">Choose a Card Greeting</label>
+<select id="template">
+<option value="May your Christmas be filled with happiness, laughter and beautiful memories!">Christmas Joy</option>
+<option value="Wishing you peace, love and countless reasons to smile this Christmas!">Peace and Love</option>
+<option value="May the magic of Christmas brighten your days and your coming year!">Christmas Magic</option>
+<option value="Wishing you a wonderful Christmas and a fantastic New Year!">Season's Wishes</option>
+<option value="May your home be filled with warmth, joy and the spirit of Christmas!">Warm Christmas</option>
+</select>
 
-  <label for="subtitle">Choose a Subtitle</label>
-  <select id="subtitle">
-    <option value="Made with warm wishes for {name}">Made with warm wishes for [Name]</option>
-    <option value="A Christmas Wish for {name}">A Christmas Wish for [Name]</option>
-    <option value="Wishing {name} a Merry Christmas">Wishing [Name] a Merry Christmas</option>
-    <option value="Special Christmas Wishes">Special Christmas Wishes</option>
-    <option value="With Love and Christmas Cheer">With Love and Christmas Cheer</option>
-    <option value="none">None</option>
-  </select>
+<label for="subtitle">Choose a Subtitle</label>
+<select id="subtitle">
+<option value="Made with warm wishes for {name}">Made with warm wishes for [Name]</option>
+<option value="A Christmas Wish for {name}">A Christmas Wish for [Name]</option>
+<option value="Wishing {name} a Merry Christmas">Wishing [Name] a Merry Christmas</option>
+<option value="Special Christmas Wishes">Special Christmas Wishes</option>
+<option value="With Love and Christmas Cheer">With Love and Christmas Cheer</option>
+<option value="none">None</option>
+</select>
 
-  <label for="design">Choose a Card Design</label>
-  <select id="design">
-    <option value="royal">Royal Crimson Velvet</option>
-    <option value="winter">Winter Forest Pine</option>
-    <option value="starlight">Golden Starlight Elegance</option>
-    <option value="gilded">Gilded Glow</option>
-    <option value="evergreen">Evergreen</option>
-    <option value="snow">Midnight Snow</option>
-    <option value="glow">Evergreen Glow</option>
-    <option value="candlelight">Candlelight</option>
-    <option value="holly">Holly & Berry</option>
-    <option value="midnight">Midnight Star</option>
-    <option value="ribbon">Red Ribbon</option>
-  </select>
+<label for="design">Choose a Card Design</label>
+<select id="design">
+<option value="royal">Royal Crimson Velvet</option>
+<option value="winter">Winter Forest Pine</option>
+<option value="starlight">Golden Starlight Elegance</option>
+<option value="gilded">Gilded Glow</option>
+<option value="evergreen">Evergreen</option>
+<option value="snow">Midnight Snow</option>
+<option value="glow">Evergreen Glow</option>
+<option value="candlelight">Candlelight</option>
+<option value="holly">Holly & Berry</option>
+<option value="midnight">Midnight Star</option>
+<option value="ribbon">Red Ribbon</option>
+</select>
 
-  <label for="message">Personal Message</label>
-  <textarea id="message" maxlength="400" placeholder="Write your own message..."></textarea>
+<label for="message">Personal Message</label>
+<textarea id="message" maxlength="400" placeholder="Write your own message..."></textarea>
 
-  <label for="sender">Your Name</label>
-  <input id="sender" type="text" maxlength="35" placeholder="Enter your name">
+<label for="sender">Your Name</label>
+<input id="sender" maxlength="35" placeholder="Enter your name">
 
-  <label for="theme">Card Colour Theme</label>
-  <select id="theme">
-    <option value="green">Forest Green & Gold</option>
-    <option value="red">Christmas Red & Gold</option>
-    <option value="cream">Elegant Cream & Gold</option>
-  </select>
+<hr style="margin:24px 0;border:0;border-top:1px solid #e8dfcf">
+<h2>✦ Personalize Your Design</h2>
 
-  <button class="button" id="reset">Reset Card</button>
+<label for="theme">Starting Colour Theme</label>
+<select id="theme">
+<option value="green">Forest Green & Gold</option>
+<option value="red">Christmas Red & Gold</option>
+<option value="cream">Elegant Cream & Gold</option>
+</select>
+
+<label for="cardTitle">Card Heading</label>
+<input id="cardTitle" maxlength="45" value="Merry Christmas!">
+
+<label for="fontChoice">Font Style</label>
+<select id="fontChoice">
+<option value="Georgia">Classic Serif</option>
+<option value="Palatino Linotype">Elegant</option>
+<option value="Garamond">Traditional</option>
+<option value="Arial">Modern</option>
+<option value="Trebuchet MS">Friendly</option>
+<option value="cursive">Handwritten Style</option>
+</select>
+
+<label for="textAlign">Text Alignment</label>
+<select id="textAlign">
+<option value="center">Center</option>
+<option value="left">Left</option>
+<option value="right">Right</option>
+</select>
+
+<label for="decorationChoice">Decorative Symbol</label>
+<select id="decorationChoice">
+<option value="✦ ❖ ✦">Golden Ornaments</option>
+<option value="❄ ✧ ❄">Snowflakes</option>
+<option value="★ ✧ ★">Stars</option>
+<option value="🎄 ✦ 🎄">Christmas Trees</option>
+<option value="❧ ❦ ❧">Holly Leaves</option>
+<option value="🎀 ✦ 🎀">Ribbon</option>
+<option value="🕯 ✦ 🕯">Candles</option>
+<option value="♡ ✧ ♡">Hearts</option>
+</select>
+
+<label for="backgroundColor">Custom Background Colour</label>
+<input id="backgroundColor" type="color" value="#123b2b">
+
+<label for="accentColor">Custom Accent Colour</label>
+<input id="accentColor" type="color" value="#d9b66f">
+
+<label for="textColor">Custom Text Colour</label>
+<input id="textColor" type="color" value="#ffffff">
+
+<label for="borderChoice">Card Border</label>
+<select id="borderChoice">
+<option value="double">Elegant Double</option>
+<option value="solid">Simple Solid</option>
+<option value="dashed">Festive Dashed</option>
+<option value="dotted">Snow Dots</option>
+<option value="ridge">Classic Ridge</option>
+<option value="none">No Border</option>
+</select>
+
+<label for="photoUpload">Add Your Own Photo (Optional)</label>
+<input id="photoUpload" type="file" accept="image/*">
+<p class="note">Your selected photo is included in the downloaded card. It is processed in your browser.</p>
+
+<button class="button" id="reset" type="button">Reset Card</button>
 </section>
 
 <section class="panel">
-  <h2 class="preview-heading">✦ Your Card Preview</h2>
+<h2 style="margin-bottom:22px">✦ Your Card Preview</h2>
+<div class="card" id="card" data-design="royal">
+<div class="decoration">✦ ❖ ✦</div>
+<img id="cardPhoto" alt="Uploaded card photo">
+<h2 id="cardTitlePreview">Merry Christmas!</h2>
+<p class="recipient" id="cardRecipient">To Someone Special</p>
+<p class="subtitle" id="cardSubtitle">Made with warm wishes for Someone Special</p>
+<p class="message" id="cardMessage">May your Christmas be filled with happiness, laughter and beautiful memories!</p>
+<div class="decoration">✦ ❖ ✦</div>
+<p class="sender" id="cardSender">With warm wishes</p>
+</div>
 
-  <div class="card" id="card" data-design="royal">
-    <div class="decoration">✦ ❖ ✦</div>
-    <h2>Merry Christmas!</h2>
-    <p class="recipient" id="cardRecipient">To Someone Special</p>
-    <p class="subtitle" id="cardSubtitle">Made with warm wishes for Someone Special</p>
-    <p class="message" id="cardMessage">May your Christmas be filled with happiness, laughter and beautiful memories!</p>
-    <div class="decoration">🎄</div>
-    <p class="sender" id="cardSender">With warm wishes</p>
-  </div>
-
-  <button class="button download" id="download">↓ Download Christmas Card (PNG)</button>
-  <p class="note">Your card is generated in your browser. No account is required.</p>
+<button class="button download" id="download" type="button">↓ Download Christmas Card (PNG)</button>
+<p class="note">Your card is generated in your browser. No account is required.</p>
 </section>
 </main>
 
 <footer>
-  <p>Made with <span>♥</span> and Christmas magic.</p>
-  <p>Christmas Wishes 2026 · Card Studio</p>
+<p>Made with <span>♥</span> and Christmas magic.</p>
+<p>Christmas Wishes 2026 · Card Studio</p>
 </footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <script>
-const recipient = document.getElementById("recipient");
-const template = document.getElementById("template");
-const subtitle = document.getElementById("subtitle");
-const design = document.getElementById("design");
-const message = document.getElementById("message");
-const sender = document.getElementById("sender");
-const theme = document.getElementById("theme");
-const card = document.getElementById("card");
+const $ = id => document.getElementById(id);
 
-const designs = {
-  royal: ["#5b101c","#21070d","Georgia","✦ ❖ ✦"],
-  winter: ["#163d35","#071c25","Georgia","❄ ✧ ❄"],
-  starlight: ["#17233e","#080e20","Palatino Linotype","✧ ★ ✧"],
-  gilded: ["#5a3518","#21160d","Georgia","❖ ✦ ❖"],
-  evergreen: ["#17432f","#092319","Garamond","❧ ✦ ❧"],
-  snow: ["#172b49","#080f21","Palatino Linotype","❄ ✦ ❄"],
-  glow: ["#1b503c","#092719","Georgia","✧ ❋ ✧"],
-  candlelight: ["#604326","#21160e","Garamond","🕯 ✦ 🕯"],
-  holly: ["#6f1825","#2c0b14","Georgia","❧ ❦ ❧"],
-  midnight: ["#171b3b","#07091b","Palatino Linotype","☾ ★ ☽"],
-  ribbon: ["#8e2028","#451018","Georgia","🎀 ✦ 🎀"]
+const recipient=$("recipient"), template=$("template"), subtitle=$("subtitle");
+const design=$("design"), message=$("message"), sender=$("sender");
+const theme=$("theme"), card=$("card"), cardTitle=$("cardTitle");
+const fontChoice=$("fontChoice"), textAlign=$("textAlign");
+const decorationChoice=$("decorationChoice");
+const backgroundColor=$("backgroundColor"), accentColor=$("accentColor");
+const textColor=$("textColor"), borderChoice=$("borderChoice");
+const photoUpload=$("photoUpload"), cardPhoto=$("cardPhoto");
+
+const palettes={
+green:["#123b2b","#d9b66f","#ffffff"],
+red:["#8e2028","#f0ca79","#ffffff"],
+cream:["#f8edcf","#8e2028","#20382c"]
 };
 
-function updatePreview() {
-  const name = recipient.value.trim() || "Someone Special";
+function updatePreview(){
+const name=recipient.value.trim()||"Someone Special";
 
-  document.getElementById("cardRecipient").textContent =
-    "To " + name;
+$("cardRecipient").textContent="To "+name;
 
-  const subtitleText = subtitle.value === "none"
-    ? ""
-    : subtitle.value.replaceAll("{name}", name);
+const sub=subtitle.value==="none"?"":subtitle.value.replaceAll("{name}",name);
+$("cardSubtitle").textContent=sub;
+$("cardSubtitle").style.display=subtitle.value==="none"?"none":"block";
 
-  const subtitleElement = document.getElementById("cardSubtitle");
-  subtitleElement.textContent = subtitleText;
-  subtitleElement.style.display = subtitle.value === "none" ? "none" : "block";
+$("cardMessage").textContent=message.value.trim()||template.value;
+$("cardSender").textContent=sender.value.trim()?"With warm wishes, "+sender.value.trim():"With warm wishes";
 
-  document.getElementById("cardMessage").textContent =
-    message.value.trim() || template.value;
+$("cardTitlePreview").textContent=cardTitle.value.trim()||"Merry Christmas!";
+card.style.fontFamily=fontChoice.value;
+card.style.textAlign=textAlign.value;
+card.dataset.design=design.value;
 
-  document.getElementById("cardSender").textContent =
-    sender.value.trim() ? "With warm wishes, " + sender.value.trim() : "With warm wishes";
+card.querySelectorAll(".decoration").forEach(el=>{
+el.textContent=decorationChoice.value;
+});
 
-  const selected = designs[design.value];
-  card.style.background = `linear-gradient(145deg,${selected[0]},${selected[1]})`;
-  card.style.fontFamily = selected[2];
-  card.querySelector(".decoration").textContent = selected[3];
-  card.dataset.design = design.value;
+const p=palettes[theme.value];
+const bg=backgroundColor.dataset.custom==="yes"?backgroundColor.value:p[0];
+const accent=accentColor.dataset.custom==="yes"?accentColor.value:p[1];
+const fg=textColor.dataset.custom==="yes"?textColor.value:p[2];
 
-  const colourThemes = {
-    green: ["#123b2b","#071c14"],
-    red: ["#9b252e","#421018"],
-    cream: ["#f8edcf","#dfc58d"]
-  };
+card.style.background=`linear-gradient(145deg,${bg},${bg})`;
+card.style.color=fg;
+card.querySelector("h2").style.color=accent;
+card.querySelectorAll(".decoration").forEach(el=>el.style.color=accent);
+$("cardSubtitle").style.color=accent;
+$("cardSender").style.color=accent;
+cardPhoto.style.borderColor=accent;
 
-  const colours = colourThemes[theme.value];
-  card.style.background = `linear-gradient(145deg,${colours[0]},${colours[1]})`;
-  card.style.color = theme.value === "cream" ? "#20382c" : "#ffffff";
-
-  const accent = theme.value === "cream" ? "#8e2028" : "#d9b66f";
-  card.querySelector("h2").style.color = accent;
-  card.querySelectorAll(".decoration").forEach(el => el.style.color = accent);
-  subtitleElement.style.color = accent;
-  document.getElementById("cardSender").style.color = accent;
+card.style.borderStyle=borderChoice.value;
+card.style.borderWidth=borderChoice.value==="none"?"0":"8px";
+card.style.borderColor=accent;
 }
 
-[recipient,template,subtitle,design,message,sender,theme].forEach(el => {
-  el.addEventListener("input",updatePreview);
-  el.addEventListener("change",updatePreview);
+[recipient,template,subtitle,design,message,sender,cardTitle,fontChoice,textAlign,decorationChoice,borderChoice].forEach(el=>{
+el.addEventListener("input",updatePreview);
+el.addEventListener("change",updatePreview);
 });
 
-document.getElementById("reset").addEventListener("click",() => {
-  recipient.value = "";
-  template.selectedIndex = 0;
-  subtitle.selectedIndex = 0;
-  design.value = "royal";
-  message.value = "";
-  sender.value = "";
-  theme.value = "green";
-  updatePreview();
+[backgroundColor,accentColor,textColor].forEach(el=>{
+el.addEventListener("input",()=>{
+el.dataset.custom="yes";
+updatePreview();
+});
 });
 
-document.getElementById("download").addEventListener("click",async () => {
-  if (typeof html2canvas === "undefined") {
-    alert("Download library unavailable. Check your internet connection.");
-    return;
-  }
+theme.addEventListener("change",()=>{
+const p=palettes[theme.value];
+backgroundColor.dataset.custom="no";
+accentColor.dataset.custom="no";
+textColor.dataset.custom="no";
+backgroundColor.value=p[0];
+accentColor.value=p[1];
+textColor.value=p[2];
+updatePreview();
+});
 
-  const button = document.getElementById("download");
+photoUpload.addEventListener("change",()=>{
+const file=photoUpload.files&&photoUpload.files[0];
+if(!file){
+cardPhoto.removeAttribute("src");
+cardPhoto.style.display="none";
+return;
+}
+if(!file.type.startsWith("image/")){
+alert("Please choose an image file.");
+photoUpload.value="";
+return;
+}
+const reader=new FileReader();
+reader.onload=()=>{
+cardPhoto.src=reader.result;
+cardPhoto.style.display="block";
+};
+reader.readAsDataURL(file);
+});
 
-  try {
-    button.disabled = true;
-    button.textContent = "Preparing your card...";
+$("reset").addEventListener("click",()=>{
+recipient.value="";
+template.selectedIndex=0;
+subtitle.selectedIndex=0;
+design.value="royal";
+message.value="";
+sender.value="";
+theme.value="green";
+cardTitle.value="Merry Christmas!";
+fontChoice.value="Georgia";
+textAlign.value="center";
+decorationChoice.value="✦ ❖ ✦";
+backgroundColor.value="#123b2b";
+accentColor.value="#d9b66f";
+textColor.value="#ffffff";
+[backgroundColor,accentColor,textColor].forEach(el=>el.dataset.custom="no");
+borderChoice.value="double";
+photoUpload.value="";
+cardPhoto.removeAttribute("src");
+cardPhoto.style.display="none";
+updatePreview();
+});
 
-    const canvas = await html2canvas(card,{scale:2,backgroundColor:null});
-    const link = document.createElement("a");
-    link.download = "Christmas-Wishes-2026.png";
-    link.href = canvas.toDataURL("image/png");
-    link.click();
-  } catch(error) {
-    console.error(error);
-    alert("Unable to download your card. Please try again.");
-  } finally {
-    button.disabled = false;
-    button.textContent = "↓ Download Christmas Card (PNG)";
-  }
+$("download").addEventListener("click",async()=>{
+if(typeof html2canvas==="undefined"){
+alert("Download library unavailable. Check your internet connection.");
+return;
+}
+const button=$("download");
+try{
+button.disabled=true;
+button.textContent="Preparing your card...";
+const canvas=await html2canvas(card,{scale:2,backgroundColor:null,useCORS:true});
+const link=document.createElement("a");
+link.download="Christmas-Wishes-2026.png";
+link.href=canvas.toDataURL("image/png");
+link.click();
+}catch(error){
+console.error(error);
+alert("Unable to download your card. Please try again.");
+}finally{
+button.disabled=false;
+button.textContent="↓ Download Christmas Card (PNG)";
+}
 });
 
 updatePreview();
